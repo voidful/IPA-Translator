@@ -1,5 +1,7 @@
 # IPA-Translator
-This project is use to translate difference languages paragraph to IPA.
+This project transcribes text in five languages into the International Phonetic Alphabet (IPA).
+
+Open the implementation for [Cantonese](cantonese), [Mandarin](mandarin), [English](english), [Esperanto](esperanto) or [Persian](persian). For a first check, try a familiar word by itself and again beside punctuation. Compare the returned IPA with the standalone transcription.
 
 ## Getting Started
 
